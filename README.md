@@ -1,211 +1,310 @@
 
-<!-- ================= HEADER ================= -->
+<!--
+  SANDANILA GODAKANDA
+  GitHub Profile Portfolio
+  Creative Developer Edition
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00C9FF,100:92FE9D&height=230&section=header&text=SANDANILA%20GODAKANDA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+<!-- HERO BANNER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Applications;Full-Stack+Web+Development;Exploring+AI+%26+Machine+Learning" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,35:111B3D,70:312E81,100:0891B2&height=260&section=header&text=SANDANILA%20GODAKANDA&fontSize=43&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPMENT&descSize=15&descColor=67E8F9&descAlignY=58&animation=fadeIn" />
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sandanila+%F0%9F%91%8B;I+Build+Web+Applications+%F0%9F%92%BB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Ideas+Into+Digital+Solutions+%E2%9C%A8" />
+
+<br/><br/>
+
 <a href="https://github.com/sandanila">
-<img src="https://img.shields.io/badge/GitHub-sandanila-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-sandanila-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/sandanila-godakanda">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="mailto:gsandanila23@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sandanila&label=PROFILE+VIEWS&color=00C9FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=sandanila&style=for-the-badge&color=0891B2&label=PROFILE+VISITORS" />
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ================= -->
+<div align="center">
 
-## ◈ 01 / ABOUT ME
+## ✦ WHO AM I?
 
-```javascript
-const sandanila = {
-    name: "Sandanila Godakanda",
-    role: "Aspiring Software Engineer",
-    location: "Galle, Sri Lanka",
-    education: "HNDIT - SLIATE",
-    
-    interests: [
-        "Full-Stack Development",
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Machine Learning"
-    ],
+### A Developer. A Creator. A Problem Solver.
 
-    currentlyBuilding: "GYMONE",
-    achievement: "1st Place - INNOVISION 2026",
-    motto: "Learn. Build. Improve. Repeat."
-};
-```
+</div>
 
-I'm an aspiring Software Engineer with completed HNDIT academic requirements at SLIATE and the mandatory internship remaining.
+I'm **Sandanila Godakanda**, an aspiring Software Engineer from Sri Lanka, passionate about creating useful digital experiences through technology.
 
-I enjoy developing practical web applications, exploring new technologies, and turning ideas into functional software solutions.
+I enjoy working across frontend and backend development, exploring Artificial Intelligence, and continuously improving my software engineering skills.
 
-**My goal:** To grow as a Software Engineer while building meaningful technology.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 👩‍💻 Developer Profile
 
-<!-- ================= TECH STACK ================= -->
+- 🎓 HNDIT – SLIATE
+- 💼 Seeking Software Engineering Internship
+- 🌍 Galle, Sri Lanka
+- 💻 Full-Stack Web Development
+- 🤖 AI & Machine Learning
 
-## ◈ 02 / TECH ARSENAL
+</td>
+<td width="50%" valign="top">
 
-### Languages
+### ⚡ My Highlights
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=js,python,java,php" />
-</p>
+- 🏆 INNOVISION 2026 – First Place
+- 🚀 Building GYMONE
+- 🔌 REST API Development
+- 🎥 Content Creation & Videography
+- 🧠 Continuous Learning
 
-### Frontend Development
+</td>
+</tr>
+</table>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite" />
-</p>
-
-### Backend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases & Development Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode" />
-</p>
-
-### Other Skills
-
-- REST API Development & Integration
-- Machine Learning
-- Responsive Web Development
-- Video Production & Editing
-- Drone Videography
+> "Great software is built through curiosity, creativity, and continuous improvement."
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+## ✦ TECHNOLOGY UNIVERSE
 
-## ◈ 03 / FEATURED PROJECTS
+Technologies and tools I use to transform ideas into working applications.
 
 <div align="center">
 
-### 🏆 01 — CREATOR-INTEL PRO
+### `01` PROGRAMMING LANGUAGES
 
-**YouTube Views & Engagement Predictor**
+<img src="https://skillicons.dev/icons?i=js,python,java,php&theme=dark" />
 
-<img src="https://img.shields.io/badge/1st%20Place-INNOVISION%202026-FFD700?style=for-the-badge" />
+### `02` FRONTEND DEVELOPMENT
 
-An AI-powered predictive web application designed to estimate YouTube video views and engagement using video metadata and Machine Learning.
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark" />
 
-**Tech Stack**
+### `03` BACKEND DEVELOPMENT
 
-`Python` `Flask` `Scikit-learn` `SQLite` `HTML` `CSS`
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-<a href="https://github.com/sandanila/YouTube-Views-Prediction">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
+### `04` DATABASES & TOOLS
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,git,github,vscode&theme=dark" />
+
+</div>
+
+### Additional Technical Skills
+
+| Area | Experience |
+|---|---|
+| Web Development | Responsive UI Development |
+| Backend | REST API Development & Integration |
+| Database | CRUD Operations, SQL, MongoDB |
+| Machine Learning | Predictive Model Development |
+| Version Control | Git, GitHub, Branches & Commits |
 
 ---
 
-### 💱 02 — CURRENCY CONVERTER
+## ✦ SELECTED WORKS
 
-**Full-Stack Currency Converter Application**
+<div align="center">
 
-A web application with separate frontend and backend components, integrating React with a Node.js and Express API.
+### PROJECT SHOWCASE
 
-**Tech Stack**
+A collection of projects that demonstrate my development journey.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🏆 CREATOR-INTEL PRO</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ACHIEVEMENT-1ST_PLACE-FFD700?style=flat-square" />
+</p>
+
+<p align="center">
+<b>AI-Powered YouTube Views & Engagement Predictor</b>
+</p>
+
+An intelligent web application that predicts YouTube video views and engagement using video metadata and machine learning.
+
+**Key Features**
+
+- Machine learning predictions
+- User registration and login
+- SQLite database integration
+- PDF certificate generation
+
+**Built With**
+
+`Python` `Flask` `Scikit-learn` `SQLite` `ReportLab`
+
+<p align="center">
+<a href="https://github.com/sandanila/YouTube-Views-Prediction">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">💱 CURRENCY CONVERTER</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/FULL_STACK_APPLICATION-7C3AED?style=flat-square" />
+</p>
+
+<p align="center">
+<b>Full-Stack Currency Converter</b>
+</p>
+
+A web application built with a separate frontend and backend architecture.
+
+**Key Features**
+
+- React-based user interface
+- Node.js backend
+- Express REST API
+- Frontend and backend integration
+
+**Built With**
 
 `React.js` `Vite` `Tailwind CSS` `Node.js` `Express.js`
 
+<p align="center">
 <a href="https://github.com/sandanila/Currency_app">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+</p>
 
-<br/><br/>
+</td>
+</tr>
 
----
+<tr>
+<td colspan="2" valign="top">
 
-### 🏋️ 03 — GYMONE
+<h3 align="center">🏋️ GYMONE – GYM MANAGEMENT SYSTEM</h3>
 
-**Gym Management System | In Progress**
+<p align="center">
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-F59E0B?style=flat-square" />
+</p>
 
-Developing a web-based gym management system with authentication, member management and membership-related functionality.
+<p align="center">
+<b>Web-Based Gym Management Platform</b>
+</p>
 
-**Tech Stack**
+Currently developing a gym management application with authentication, member management, and membership-related functionality.
+
+**Development Focus**
+
+- Authentication using Firebase
+- Admin and member dashboards
+- Member management
+- Membership plan management
+- Reusable component architecture
+
+**Built With**
 
 `Next.js` `React.js` `JavaScript` `Tailwind CSS` `Firebase`
 
+<div align="center">
+
 <a href="https://github.com/sandanila/GYMONE">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/VIEW_GYMONE-0891B2?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ================= ACHIEVEMENTS ================= -->
-
-## ◈ 04 / ACHIEVEMENTS
+## ✦ ACHIEVEMENTS & EDUCATION
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🏆_1ST_PLACE-INNOVISION_2026-FFD700?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🥇_FIRST_PLACE-INNOVISION_2026-FFD700?style=for-the-badge" />
 
 ### INNOVISION 2026
 
-First Place Winner – HNDIT Individual Project
+**1st Place Winner – HNDIT Individual Project**
 
-**Creator-Intel PRO – AI-powered YouTube Views & Engagement Prediction**
+Creator-Intel PRO – AI-powered YouTube Views and Engagement Prediction.
 
 </div>
 
----
+### 🎓 Education
 
-<!-- ================= EXPERIENCE ================= -->
+**Higher National Diploma in Information Technology (HNDIT)**
 
-## ◈ 05 / BEYOND CODING
+Sri Lanka Institute of Advanced Technological Education (SLIATE) | 2024–2026
 
-### 🎥 Content Creator & Videographer
+- Academic requirements completed.
+- Mandatory internship remaining.
 
-**2021 – Present**
+**G.C.E. Advanced Level – Physical Science Stream**
 
-- Manage personal YouTube channels and Facebook pages.
-- Produce travel videos, event coverage and aerial footage.
-- Handle video shooting, editing and publishing.
-- Work with drones, mobile devices and gimbals.
-- Video editing using CapCut and DaVinci Resolve.
+Siridhamma College, Labuduwa | 2023
 
-### 🎬 SLIATE Official Media Team
+### 📜 Certifications
 
-**2024 – 2026**
-
-- Contributed to institutional video production.
-- Handled event shooting, editing and content publishing.
-- Managed the video production workflow.
+- Basics and Structure of Java Programming – Alison (2025)
+- Web Design for Beginners – University of Moratuwa (CODL)
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## ◈ 06 / GITHUB ANALYTICS
+## ✦ CREATIVE SIDE
 
 <div align="center">
+
+<img src="https://img.shields.io/badge/CREATIVE-VIDEO_PRODUCTION-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EXPERIENCE-2021_PRESENT-0891B2?style=for-the-badge" />
+
+### Beyond Software Development 🎬
+
+</div>
+
+Alongside software development, I enjoy creating digital content and capturing stories through videography.
+
+**What I do**
+
+- Travel and event videography
+- Drone videography
+- Video shooting and editing
+- Digital content creation
+- Social media content publishing
+
+**Creative Tools**
+
+`CapCut` `DaVinci Resolve` `Drones` `Gimbals`
+
+**Media Experience**
+
+- SLIATE Official Media Team (2024–2026)
+- Independent Content Creator (2021–Present)
+- YouTube: Sanda Fly Visuals / Sandanila Godakanda
+- Facebook: Sanda Fly Visuals / Sanda Godakanda
+
+---
+
+## ✦ GITHUB ACTIVITY
+
+<div align="center">
+
+### My Development Journey
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sandanila&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
@@ -213,36 +312,72 @@ First Place Winner – HNDIT Individual Project
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sandanila&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=sandanila&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sandanila&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## ✦ CURRENT FOCUS
 
-## ◈ 07 / LET'S CONNECT
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Building
+
+- GYMONE – Gym Management System
+- Full-Stack Web Applications
+- Practical Software Solutions
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Exploring
+
+- React.js & Next.js
+- Node.js & Backend Development
+- AI & Machine Learning
+- Software Engineering Practices
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ LET'S BUILD SOMETHING!
 
 <div align="center">
 
-**Have an interesting project or opportunity? Let's connect!**
+### Open to Software Engineering Internship Opportunities
+
+Interested in connecting with developers, learning from experienced engineers, and contributing to meaningful software projects.
+
+<br/>
 
 <a href="mailto:gsandanila23@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/LET'S_TALK-EMAIL_ME-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/sandanila-godakanda">
-<img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://github.com/sandanila">
-<img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/FOLLOW-GITHUB-181717?style=for-the-badge&logo=github" />
 </a>
 
 <br/><br/>
 
-### "Building Today. Innovating Tomorrow." 🚀
+**SANDANILA GODAKANDA**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00C9FF,100:92FE9D&height=120&section=footer" width="100%" />
+`LEARN` • `BUILD` • `CREATE` • `INNOVATE`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:050816&height=120&section=footer" />
 
 </div>
